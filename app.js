@@ -76,7 +76,7 @@ app.post("/api/admin/codes/delete", async (req, res) => {
 });
 
 if (!process.env.VERCEL) {
-  app.use(express.static(path.join(__dirname)));
+  app.use(express.static(path.join(__dirname, "public")));
 }
 
 module.exports = app;

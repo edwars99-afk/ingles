@@ -211,7 +211,7 @@ while ($listener.IsListening) {
     }
 
     $relative = if ($path -eq "/") { "index.html" } else { $path.TrimStart("/") }
-    $filePath = Join-Path $Root ($relative -replace "/", [IO.Path]::DirectorySeparatorChar)
+    $filePath = Join-Path $Root "public" ($relative -replace "/", [IO.Path]::DirectorySeparatorChar)
     Serve-File $context $filePath
   }
   catch {
