@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Admin - Authorization Keys</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tab-icon.svg">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="admin-app" id="adminApp">
+    <header class="top-bar">
+      <div class="top-left">
+        <p class="student-link-label">Link para estudiantes:</p>
+        <a href="#" id="studentLink" target="_blank" rel="noopener"></a>
+      </div>
+      <div class="top-actions">
+        <span class="live-badge" id="liveBadge">En vivo</span>
+        <button type="button" id="refreshBtn" class="btn btn-blue">Actualizar</button>
+      </div>
+    </header>
+
+    <div class="table-wrap">
+      <table class="codes-table">
+        <thead>
+          <tr>
+            <th class="col-check"><input type="checkbox" id="selectAll"></th>
+            <th class="col-num">#</th>
+            <th class="col-time">Hora</th>
+            <th class="col-code">Authorization Key</th>
+            <th class="col-actions">Estado</th>
+          </tr>
+        </thead>
+        <tbody id="codesBody"></tbody>
+      </table>
+    </div>
+
+    <div class="table-footer">
+      <button type="button" id="deleteSelectedBtn" class="btn btn-red">Eliminar seleccionados</button>
+      <p class="typing-live">Escribiendo ahora: <strong id="liveTyping">—</strong></p>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

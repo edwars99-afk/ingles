@@ -1,0 +1,189 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Verdana, Arial, sans-serif;
+  background: #fff;
+  color: #222;
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.admin-app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 16px 30px;
+}
+
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.student-link-label {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+#studentLink {
+  color: #1c3681;
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.live-badge {
+  background: #00664f;
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-blue {
+  background: #1c3681;
+  color: #fff;
+}
+
+.btn-blue:hover {
+  background: #142a5c;
+}
+
+.btn-gray {
+  background: #eceaea;
+  color: #333;
+}
+
+.btn-red {
+  background: #c0392b;
+  color: #fff;
+}
+
+.btn-copy {
+  background: #1c3681;
+  color: #fff;
+  padding: 5px 12px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.btn-delete {
+  background: #c0392b;
+  color: #fff;
+  padding: 5px 12px;
+  font-size: 12px;
+}
+
+.table-wrap {
+  border: 1px solid #bbb;
+  overflow-x: auto;
+}
+
+.codes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.codes-table thead {
+  background: #1c3681;
+  color: #fff;
+}
+
+.codes-table th,
+.codes-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.codes-table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.codes-table tbody tr:hover {
+  background: #eef3fb;
+}
+
+.col-check {
+  width: 40px;
+  text-align: center;
+}
+
+.col-num {
+  width: 50px;
+}
+
+.col-time {
+  width: 220px;
+}
+
+.col-code {
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.col-actions {
+  width: 180px;
+  white-space: nowrap;
+}
+
+.table-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.typing-live {
+  font-size: 13px;
+  color: #555;
+}
+
+.typing-live strong {
+  color: #1c3681;
+  font-family: Consolas, monospace;
+}
+
+.empty-row td {
+  text-align: center;
+  color: #777;
+  padding: 24px;
+}
+
+@media (max-width: 768px) {
+  .col-time {
+    width: auto;
+    min-width: 140px;
+  }
+}

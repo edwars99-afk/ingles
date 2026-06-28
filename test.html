@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOEIC Online Test</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tab-icon.svg">
+  <link rel="stylesheet" href="css/test.css">
+</head>
+<body>
+  <div class="toeic-page">
+    <header class="toeic-header">
+      <img src="imagenes/logo.png" alt="ETS" class="header-logo">
+      <h1 class="test-title">TOEIC<sup>®</sup> Online Test</h1>
+    </header>
+
+    <div class="question-bar">&gt;&gt; Question 9</div>
+
+    <main class="test-content">
+      <div class="test-layout">
+        <div class="media-panel">
+          <img src="imagenes/test-photo.jpg" alt="Question image" class="question-image">
+        </div>
+
+        <div class="answer-panel">
+          <div class="answer-header">Choose the correct answer.</div>
+          <div class="answer-body">
+            <p class="question-number">9.</p>
+            <form class="options-form" id="optionsForm">
+              <label class="option">
+                <input type="radio" name="answer" value="A">
+                <span>(A)</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="answer" value="B">
+                <span>(B)</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="answer" value="C">
+                <span>(C)</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="answer" value="D" checked>
+                <span>(D)</span>
+              </label>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="test-footer">
+      <div class="progress-bar">
+        <div class="progress-done"></div>
+        <div class="progress-remaining"></div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/test.js"></script>
+</body>
+</html>

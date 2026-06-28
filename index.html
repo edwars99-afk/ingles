@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tab-icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="toeic-page">
+    <header class="toeic-header">
+      <img src="imagenes/logo.png" alt="ETS - TOEIC Listening and Reading Test" class="header-logo">
+    </header>
+
+    <main class="toeic-main">
+      <div class="hero-area">
+        <form class="login-box" id="loginForm" novalidate>
+          <div class="login-header">Login</div>
+          <div class="login-body">
+            <label for="authKey" id="authLabel">Authorization Key</label>
+            <input
+              type="text"
+              id="authKey"
+              name="authKey"
+              autocomplete="off"
+              spellcheck="false"
+              maxlength="8"
+              required
+            >
+            <p class="login-error" id="loginError" hidden></p>
+          </div>
+          <div class="login-footer">
+            <button type="submit" class="enter-btn">Enter</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
